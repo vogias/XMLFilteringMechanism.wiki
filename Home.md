@@ -32,3 +32,14 @@ When the XMLFiltering completes its run in the destination folder path given in 
 **_Tip:_**
 For large numbers of XML files on the command above you should add the argument Xmx and define the maximum size of heap size that should be used by the java virtual machine like this:
 > java -Xmx4096m -jar XMLFiltering.java
+
+## Validation report
+The validation report created as a result of XMLFiltering contains info related to files that are filtered out.At the tail of the report you can also see some general information like the following:
+
+` Total parsed files:6`
+
+` Total time (ms):256`
+
+` Number of filtered in records:0`
+
+` Number of filtered out records:6`
