@@ -28,6 +28,7 @@ Depending on the operating system of your machine open cmd (for Windows) a bash 
 > java -jar XMLFiltering.jar
 
 When the XMLFiltering completes its run in the destination folder path given in previous step will be created a folder named FILTERED_IN and a folder named FILTERED_OUT that contain the relative XML files.If you have chosen the XMLFiltering to create a report you can find it in the destination folder.
+
 **_Tip:_**
 For large numbers of XML files on the command above you should add the argument Xmx and define the maximum size of heap size that should be used by the java virtual machine like this:
 > java -Xmx4096m -jar XMLFiltering.java
