@@ -43,3 +43,7 @@ The validation report created as a result of XMLFiltering contains info related 
 ` Number of filtered in records:0`
 
 ` Number of filtered out records:6`
+
+## Log file structure
+
+DATE---REPONAME---XPATH_EXPRESSION---RECORDS---DURATION(in ms)---FILTEREDIN---FILTEREDOUT
