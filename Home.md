@@ -46,4 +46,4 @@ The validation report created as a result of XMLFiltering contains info related 
 
 ## Log file structure
 
-DATE---REPONAME---XPATH_EXPRESSION---RECORDS---DURATION(in ms)---FILTEREDIN---FILTEREDOUT
+> DATE---REPONAME---XPATH_EXPRESSION---RECORDS---DURATION(in ms)---FILTEREDIN---FILTEREDOUT
